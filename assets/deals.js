@@ -1,0 +1,1 @@
+(()=>{const{$$:d,time:s}=DG,e=a=>Date.UTC(...a.split("-").map((t,f)=>f===1?t-1:+t))/864e5;d("[data-left]").forEach(a=>{const t=e(a.dataset.left)-e(s.date);t>0&&t<31&&(a.textContent=t===1?"Last day today":`${t} days left`)})})();
