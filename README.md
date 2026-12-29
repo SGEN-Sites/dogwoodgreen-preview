@@ -19,4 +19,4 @@ A design proposal for Dogwood Green, a cannabis dispensary at 5 Central Avenue i
 Plain HTML, CSS and JavaScript with no framework, no trackers and no outside requests while browsing. Motion stops for visitors who ask their device for less of it.
 
 ## Pictures
-The logo, product photos and several pictures come from the live site. Room scenes, the shelf objects and the opening film (a wide and a tall cut) were generated with AI. They are listed on the picture credits page. Map data is from OpenStreetMap contributors (ODbL).
+The logo, product photos and several pictures come from the live site. Room scenes, still lifes, shelf objects, book spines, the wood, wall and paper surfaces and the opening film (a wide and a tall cut) were generated with AI. They are listed on the picture credits page. Product packs were cut out from the makers' own photos on the live menu. Map data is from OpenStreetMap contributors (ODbL).
